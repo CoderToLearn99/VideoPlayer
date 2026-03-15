@@ -1,0 +1,19 @@
+/* 
+  Localizable.strings
+  VideoPlayer
+
+  Created by Kaveri Patil on 15/03/26.
+  
+*/
+
+"Network.InvalidURL" = "The request URL could not be constructed.";
+"Network.RateLimitExceeded" =  "Pexels API rate limit reached. Please wait a moment and try again.";
+"Network.NetworkFailure" = "No internet connection. Please check your network settings.";
+"Network.DecodingFailure" = "Failed to parse the server response. Please try again.";
+"Network.UnexpectedStatus" = "Unexpected server response";
+"Network.ServerError" = "Server returned an error. Please try again.";
+"Network.RequestCancelled" = "Request was cancelled.";
+"Network.UnknownError" = "Unknown error occured ";
+
+"VideoList.Title" = "Discover";
+
