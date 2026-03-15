@@ -79,10 +79,3 @@ struct VideoCardView: View {
         )
     }
 }
-
-private struct Constants {
-    let aspectRatio: CGFloat = 0.714
-    let dampingFraction: CGFloat = 0.65
-    let springResponse: CGFloat = 0.25
-    let opacity: CGFloat = 0.45
-}
